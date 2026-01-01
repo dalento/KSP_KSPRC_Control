@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("KSP_KSPRC_Control")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a719dc417a0edcaa42659905175b09f6307f8507")]
 [assembly: System.Reflection.AssemblyProductAttribute("KSP_KSPRC_Control")]
 [assembly: System.Reflection.AssemblyTitleAttribute("KSP_KSPRC_Control")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
